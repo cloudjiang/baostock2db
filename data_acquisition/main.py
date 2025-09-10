@@ -4,6 +4,11 @@
 BaoStock2DB 主应用程序
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import click
 import logging
 import sys
